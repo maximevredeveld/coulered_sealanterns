@@ -1,7 +1,7 @@
 # Coloured Sealanterns
 
 Create coloured sea lanterns with a custom recipe
-![recipe.png](../../All%20the%20things/Minecraft%20Modding/Sea%20Lanterns/SeaLanterns/Images/recipe.png)
+![recipe](https://github.com/maximevredeveld/coulered_sealanterns/blob/master/recipe.png)
 
 ### Requirements
 - Minecraft: 1.26.3
